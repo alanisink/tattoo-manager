@@ -1,1 +1,9 @@
-{"name":"Tattoo Manager","short_name":"Tattoo Manager","start_url":"./index.html","display":"standalone","background_color":"#f4f0e9","theme_color":"#292722","icons":[]}
+{
+  "name": "Tattoo Manager",
+  "short_name": "Tattoo Manager",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f0e9",
+  "theme_color": "#292722",
+  "icons": []
+}
